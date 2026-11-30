@@ -7,12 +7,14 @@ workflows:
         - 'laminas/laminas-ci-matrix-action@1.36.0'
         - 'laminas/laminas-continuous-integration-action@1.48.0'
     '.github/workflows/docs-build.yml':
-        - 'laminas/documentation-theme@fe3863ca6da14ac84356c5fac64d48108f58b335'
+        - 'laminas/documentation-theme@master'
     '.github/workflows/release-on-milestone-closed.yml': []
     '.github/workflows/require-checker.yml':
         - 'actions/checkout@v7.0.1'
         - 'ramsey/composer-install@4.0.0'
         - 'shivammathur/setup-php@2.37.2'
+    '.github/workflows/verify-github-actions-lockfile.yml':
+        - 'actions/checkout@v7.0.1'
 dependencies:
     'actions/cache@cdf6c1fa76f9f475f3d7449005a359c84ca0f306':
         ref: 'v5.0.3'
@@ -24,9 +26,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'laminas/documentation-theme@fe3863ca6da14ac84356c5fac64d48108f58b335':
+    'laminas/documentation-theme@master':
         ref: 'master'
-        commit: 'sha1-fe3863ca6da14ac84356c5fac64d48108f58b335'
+        commit: 'sha1-714c43f745f03dcd016b51b527fd81f77f092ef7'
         owner_id: 47865178
         repo_id: 228961831
     'laminas/laminas-ci-matrix-action@1.36.0':
