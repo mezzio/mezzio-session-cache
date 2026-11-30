@@ -1,5 +1,10 @@
 {
+    "config": {
+        "platform": {
+            "php": "8.3.99"
+        }
+    },
     "require-dev": {
-        "maglnet/composer-require-checker": "^4.16.1"
+        "maglnet/composer-require-checker": "^4.20"
     }
 }
