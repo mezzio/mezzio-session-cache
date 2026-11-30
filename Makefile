@@ -1,6 +1,9 @@
 # Minimum version of PHP supported by this project
 PHP_VERSION ?= 8.3
-PHP_EXTENSIONS ?= apcu mbstring json xdebug
+#
+# Note: bcmath and intl require by tooling dependencies
+#
+PHP_EXTENSIONS ?= bcmath intl mbstring json xdebug
 
 DOCKER_IMAGE_NAME = mezzio/session-cache
 
