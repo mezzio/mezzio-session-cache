@@ -52,7 +52,7 @@
         "phpstan/phpstan-phpunit": "^2.1.5",
         "phpstan/phpstan-strict-rules": "^2.1.2",
         "phpunit/phpunit": "^11.5.58",
-        "psalm/plugin-phpunit": "^0.22.2",
+        "psalm/plugin-phpunit": "^1.0.0",
         "vimeo/psalm": "^6.21.4"
     },
     "suggest": {
